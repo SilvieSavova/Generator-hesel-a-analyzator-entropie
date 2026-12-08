@@ -17,3 +17,6 @@ Vytvoření programu pro generování bezpečných a silných hesel, která neby
 - Přidání pořadového číslování vygenerovaných hesel
 - Přidání hromadného generování hesel
 - Úprava ovládání programu pro možnost pokračování v generování nebo ukončení aplikace
+
+### 8. 12. 2026
+- Vytvoření grafického rozhraní pro generátor hesel a analýzy entropie
